@@ -1,276 +1,229 @@
 cluster_id,psu_id,stratum_id,pop_type,adm1_name,adm2_name,partner,round,reported_status
-idp_NG002002_C01,S001,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C02,S001,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C03,S001,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C04,S001,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C05,S001,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C06,S001,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C07,S001,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C08,S001,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C09,S002,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C10,S002,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C11,S002,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C12,S003,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C13,S003,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002002_C14,S004,idp_NG002002,idp,Adamawa,Fufore,Partner B,2,accessible
-idp_NG002004_C01,S009,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C02,S010,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C03,S010,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C04,S010,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C05,S011,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C06,S011,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C07,S011,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C08,S011,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C09,S011,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C10,S011,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C11,S011,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C12,S011,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C13,S011,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C14,S012,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002004_C15,S012,idp_NG002004,idp,Adamawa,Gombi,Partner B,2,accessible
-idp_NG002005_C01,S013,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C02,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C03,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C04,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C05,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C06,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C07,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C08,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C09,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C10,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C11,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C12,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C13,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002005_C14,S014,idp_NG002005,idp,Adamawa,Girei,Partner B,2,accessible
-idp_NG002007_C01,S019,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C02,S019,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C03,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C04,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C05,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C06,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C07,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C08,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C09,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C10,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C11,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C12,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C13,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C14,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002007_C15,S020,idp_NG002007,idp,Adamawa,Hong,Partner B,2,accessible
-idp_NG002008_C01,S021,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002008_C02,S021,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002008_C03,S021,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002008_C04,S021,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002008_C05,S021,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002008_C06,S021,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002008_C07,S021,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002008_C08,S021,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002008_C09,S021,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002008_C10,S021,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002008_C11,S021,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002008_C12,S022,idp_NG002008,idp,Adamawa,Jada,Partner B,2,accessible
-idp_NG002014_C01,S035,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C02,S035,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C03,S035,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C04,S035,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C05,S035,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C06,S036,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C07,S036,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C08,S036,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C09,S036,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C10,S036,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C11,S037,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C12,S037,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C13,S038,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C14,S038,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002014_C15,S039,idp_NG002014,idp,Adamawa,Mubi North,Partner B,2,accessible
-idp_NG002018_C01,S051,idp_NG002018,idp,Adamawa,Song,Partner B,2,accessible
-idp_NG002018_C02,S051,idp_NG002018,idp,Adamawa,Song,Partner B,2,accessible
-idp_NG002018_C03,S051,idp_NG002018,idp,Adamawa,Song,Partner B,2,accessible
-idp_NG002018_C04,S051,idp_NG002018,idp,Adamawa,Song,Partner B,2,accessible
-idp_NG002018_C05,S052,idp_NG002018,idp,Adamawa,Song,Partner B,2,accessible
-idp_NG002018_C06,S052,idp_NG002018,idp,Adamawa,Song,Partner B,2,accessible
-idp_NG002018_C07,S052,idp_NG002018,idp,Adamawa,Song,Partner B,2,accessible
-idp_NG002018_C08,S052,idp_NG002018,idp,Adamawa,Song,Partner B,2,accessible
-idp_NG002018_C09,S052,idp_NG002018,idp,Adamawa,Song,Partner B,2,accessible
-idp_NG002018_C10,S052,idp_NG002018,idp,Adamawa,Song,Partner B,2,accessible
-idp_NG002020_C01,S054,idp_NG002020,idp,Adamawa,Yola North,Partner B,2,accessible
-idp_NG002020_C02,S054,idp_NG002020,idp,Adamawa,Yola North,Partner B,2,accessible
-idp_NG002020_C03,S054,idp_NG002020,idp,Adamawa,Yola North,Partner B,2,accessible
-idp_NG002020_C04,S054,idp_NG002020,idp,Adamawa,Yola North,Partner B,2,accessible
-idp_NG002020_C05,S054,idp_NG002020,idp,Adamawa,Yola North,Partner B,2,accessible
-idp_NG002020_C06,S054,idp_NG002020,idp,Adamawa,Yola North,Partner B,2,accessible
-idp_NG002020_C07,S054,idp_NG002020,idp,Adamawa,Yola North,Partner B,2,accessible
-idp_NG002020_C08,S055,idp_NG002020,idp,Adamawa,Yola North,Partner B,2,accessible
-idp_NG002020_C09,S055,idp_NG002020,idp,Adamawa,Yola North,Partner B,2,accessible
-idp_NG002020_C10,S055,idp_NG002020,idp,Adamawa,Yola North,Partner B,2,accessible
-idp_NG002020_C11,S055,idp_NG002020,idp,Adamawa,Yola North,Partner B,2,accessible
-idp_NG002021_C01,S056,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C02,S057,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C03,S057,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C04,S058,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C05,S058,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C06,S060,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C07,S060,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C08,S060,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C09,S060,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C10,S060,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C11,S060,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C12,S060,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C13,S060,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C14,S060,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C15,S060,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-idp_NG002021_C16,S060,idp_NG002021,idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002002_C01,NG002002_hex36130,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C02,NG002002_hex36226,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C03,NG002002_hex36804,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,inaccessible
-non_idp_NG002002_C04,NG002002_hex36996,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C05,NG002002_hex37281,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C06,NG002002_hex37474,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C07,NG002002_hex37665,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,inaccessible
-non_idp_NG002002_C08,NG002002_hex38144,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C10,NG002002_hex38532,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C11,NG002002_hex38628,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C12,NG002002_hex38628,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C13,NG002002_hex38629,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C14,NG002002_hex38723,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C15,NG002002_hex38729,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C16,NG002002_hex38921,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002002_C17,NG002002_hex39113,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002004_C01,NG002004_hex36719,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C02,NG002004_hex36911,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C03,NG002004_hex37009,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C04,NG002004_hex37106,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C05,NG002004_hex37200,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C06,NG002004_hex37295,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C07,NG002004_hex37392,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C08,NG002004_hex37394,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C09,NG002004_hex37680,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C10,NG002004_hex38065,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C11,NG002004_hex38354,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C12,NG002004_hex38642,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C16,NG002004_hex39024,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_C17,NG002004_hex39024,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002005_C01,NG002005_hex37192,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C02,NG002005_hex37670,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C03,NG002005_hex37766,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C04,NG002005_hex37861,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C05,NG002005_hex37861,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C06,NG002005_hex37861,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C07,NG002005_hex37957,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C08,NG002005_hex37958,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,inaccessible
-non_idp_NG002005_C09,NG002005_hex37958,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,inaccessible
-non_idp_NG002005_C10,NG002005_hex37958,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,inaccessible
-non_idp_NG002005_C12,NG002005_hex38054,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C13,NG002005_hex38054,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C14,NG002005_hex38153,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C15,NG002005_hex38246,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C16,NG002005_hex38248,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002005_C17,NG002005_hex38344,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002007_C01,NG002007_hex38931,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C02,NG002007_hex39217,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C03,NG002007_hex39412,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C04,NG002007_hex39600,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C05,NG002007_hex39697,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C06,NG002007_hex39793,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C07,NG002007_hex39793,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C08,NG002007_hex39889,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C09,NG002007_hex39985,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C10,NG002007_hex40082,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C11,NG002007_hex40272,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C12,NG002007_hex40276,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C13,NG002007_hex40467,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C14,NG002007_hex40658,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C15,NG002007_hex40754,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C16,NG002007_hex40852,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002007_C17,NG002007_hex40948,non_idp_NG002007,non_idp,Adamawa,Hong,Partner B,2,accessible
-non_idp_NG002008_C01,NG002008_hex35646,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C02,NG002008_hex35931,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C03,NG002008_hex36027,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C05,NG002008_hex36124,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C06,NG002008_hex36223,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C07,NG002008_hex36413,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C08,NG002008_hex36510,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C09,NG002008_hex36510,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C10,NG002008_hex36510,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C11,NG002008_hex36607,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C12,NG002008_hex36608,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C13,NG002008_hex36798,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C14,NG002008_hex36893,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C15,NG002008_hex36990,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_C17,NG002008_hex37183,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002014_C01,NG002014_hex40948,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C02,NG002014_hex41044,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C03,NG002014_hex41138,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C04,NG002014_hex41138,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C05,NG002014_hex41138,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C06,NG002014_hex41138,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C07,NG002014_hex41138,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C08,NG002014_hex41140,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C09,NG002014_hex41236,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C10,NG002014_hex41330,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C11,NG002014_hex41330,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C12,NG002014_hex41330,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C13,NG002014_hex41330,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C14,NG002014_hex41332,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C15,NG002014_hex41427,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C16,NG002014_hex41428,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002014_C17,NG002014_hex41429,non_idp_NG002014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
-non_idp_NG002018_C01,NG002018_hex36716,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C02,NG002018_hex36906,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C03,NG002018_hex37004,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C04,NG002018_hex37100,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C05,NG002018_hex37294,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C06,NG002018_hex37580,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C07,NG002018_hex37771,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C09,NG002018_hex38252,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C10,NG002018_hex38443,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C11,NG002018_hex38444,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C12,NG002018_hex38444,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C13,NG002018_hex38542,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C14,NG002018_hex38731,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C15,NG002018_hex38831,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C16,NG002018_hex39114,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002018_C17,NG002018_hex39597,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002020_C01,NG002020_hex37573,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
-non_idp_NG002020_C02,NG002020_hex37573,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
-non_idp_NG002020_C03,NG002020_hex37669,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,inaccessible
-non_idp_NG002020_C04,NG002020_hex37669,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,inaccessible
-non_idp_NG002020_C05,NG002020_hex37669,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,inaccessible
-non_idp_NG002020_C06,NG002020_hex37669,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,inaccessible
-non_idp_NG002020_C07,NG002020_hex37669,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,inaccessible
-non_idp_NG002020_C14,NG002020_hex37860,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
-non_idp_NG002020_C15,NG002020_hex37861,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
-non_idp_NG002020_C16,NG002020_hex37861,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
-non_idp_NG002020_C17,NG002020_hex37957,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
-non_idp_NG002021_C01,NG002021_hex36613,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C02,NG002021_hex36901,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C03,NG002021_hex36998,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C04,NG002021_hex37285,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C05,NG002021_hex37476,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C06,NG002021_hex37477,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C07,NG002021_hex37573,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C08,NG002021_hex37573,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C09,NG002021_hex37764,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C10,NG002021_hex37860,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C11,NG002021_hex37860,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C12,NG002021_hex37860,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C13,NG002021_hex37860,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C14,NG002021_hex37956,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C15,NG002021_hex38052,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C16,NG002021_hex38052,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002021_C17,NG002021_hex38148,non_idp_NG002021,non_idp,Adamawa,Yola South,Partner B,2,accessible
-non_idp_NG002002_R1_01,NG002002_hex36802,non_idp_NG002002,non_idp,Adamawa,Fufore,Partner B,2,accessible
-non_idp_NG002004_R1_01,NG002004_hex37201,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_R1_02,NG002004_hex37871,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002004_R1_03,NG002004_hex38834,non_idp_NG002004,non_idp,Adamawa,Gombi,Partner B,2,accessible
-non_idp_NG002005_R1_01,NG002005_hex37385,non_idp_NG002005,non_idp,Adamawa,Girei,Partner B,2,accessible
-non_idp_NG002008_R1_01,NG002008_hex35836,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002008_R1_02,NG002008_hex36511,non_idp_NG002008,non_idp,Adamawa,Jada,Partner B,2,accessible
-non_idp_NG002018_R1_01,NG002018_hex37676,non_idp_NG002018,non_idp,Adamawa,Song,Partner B,2,accessible
-non_idp_NG002020_R1_01,NG002020_hex37668,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
-non_idp_NG002020_R1_02,NG002020_hex37668,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
-non_idp_NG002020_R1_03,NG002020_hex37668,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
-non_idp_NG002020_R1_04,NG002020_hex37668,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
-non_idp_NG002020_R1_05,NG002020_hex37668,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
-non_idp_NG002020_R1_06,NG002020_hex37668,non_idp_NG002020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.002_C05,S003,idp_NGA.002.002,idp,Adamawa,Fufore,Partner B,2,accessible
+idp_NGA.002.002_C06,S003,idp_NGA.002.002,idp,Adamawa,Fufore,Partner B,2,accessible
+idp_NGA.002.002_C07,S003,idp_NGA.002.002,idp,Adamawa,Fufore,Partner B,2,accessible
+idp_NGA.002.002_C08,S003,idp_NGA.002.002,idp,Adamawa,Fufore,Partner B,2,accessible
+idp_NGA.002.002_C09,S003,idp_NGA.002.002,idp,Adamawa,Fufore,Partner B,2,accessible
+idp_NGA.002.002_C10,S003,idp_NGA.002.002,idp,Adamawa,Fufore,Partner B,2,accessible
+idp_NGA.002.002_C11,S003,idp_NGA.002.002,idp,Adamawa,Fufore,Partner B,2,accessible
+idp_NGA.002.004_C01,S010,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,inaccessible
+idp_NGA.002.004_C02,S010,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,inaccessible
+idp_NGA.002.004_C03,S010,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,inaccessible
+idp_NGA.002.004_C04,S010,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,inaccessible
+idp_NGA.002.004_C05,S010,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,inaccessible
+idp_NGA.002.004_C06,S010,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,inaccessible
+idp_NGA.002.004_C07,S011,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,accessible
+idp_NGA.002.004_C08,S011,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,accessible
+idp_NGA.002.004_C09,S011,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,accessible
+idp_NGA.002.004_C10,S011,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,accessible
+idp_NGA.002.004_C11,S011,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,accessible
+idp_NGA.002.004_C12,S011,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,accessible
+idp_NGA.002.004_C13,S012,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,inaccessible
+idp_NGA.002.004_C14,S012,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,inaccessible
+idp_NGA.002.004_C15,S012,idp_NGA.002.004,idp,Adamawa,Gombi,Partner B,2,inaccessible
+idp_NGA.002.005_C04,S016,idp_NGA.002.005,idp,Adamawa,Girei,Partner B,2,accessible
+idp_NGA.002.005_C05,S016,idp_NGA.002.005,idp,Adamawa,Girei,Partner B,2,accessible
+idp_NGA.002.005_C06,S016,idp_NGA.002.005,idp,Adamawa,Girei,Partner B,2,accessible
+idp_NGA.002.005_C07,S016,idp_NGA.002.005,idp,Adamawa,Girei,Partner B,2,accessible
+idp_NGA.002.005_C08,S016,idp_NGA.002.005,idp,Adamawa,Girei,Partner B,2,accessible
+idp_NGA.002.005_C09,S016,idp_NGA.002.005,idp,Adamawa,Girei,Partner B,2,accessible
+idp_NGA.002.005_C10,S016,idp_NGA.002.005,idp,Adamawa,Girei,Partner B,2,accessible
+idp_NGA.002.007_C09,S021,idp_NGA.002.007,idp,Adamawa,Hong,Partner B,2,accessible
+idp_NGA.002.007_C10,S021,idp_NGA.002.007,idp,Adamawa,Hong,Partner B,2,accessible
+idp_NGA.002.007_C11,S021,idp_NGA.002.007,idp,Adamawa,Hong,Partner B,2,accessible
+idp_NGA.002.013_C01,S028,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C02,S028,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C03,S029,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C04,S029,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C05,S029,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C06,S029,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C07,S029,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C08,S030,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C09,S030,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C10,S030,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C11,S030,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C12,S031,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C13,S031,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C14,S031,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.013_C15,S031,idp_NGA.002.013,idp,Adamawa,Michika,Partner B,2,accessible
+idp_NGA.002.014_C01,S033,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C02,S033,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C03,S033,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C04,S033,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C05,S033,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C06,S033,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C07,S033,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C08,S034,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C09,S034,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C10,S034,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C11,S034,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C12,S034,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.014_C13,S034,idp_NGA.002.014,idp,Adamawa,Mubi North,Partner B,2,accessible
+idp_NGA.002.018_C01,S048,idp_NGA.002.018,idp,Adamawa,Song,Partner B,2,accessible
+idp_NGA.002.018_C02,S049,idp_NGA.002.018,idp,Adamawa,Song,Partner B,2,accessible
+idp_NGA.002.020_C01,S051,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C02,S051,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C03,S051,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C04,S051,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C05,S051,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C06,S051,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C07,S051,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C08,S051,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C09,S051,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C12,S053,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C13,S054,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C14,S054,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+idp_NGA.002.020_C15,S054,idp_NGA.002.020,idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.002_C01,NGA.002.002_hex36322,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C02,NGA.002.002_hex36802,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C03,NGA.002.002_hex36995,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C04,NGA.002.002_hex37186,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C05,NGA.002.002_hex37472,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C06,NGA.002.002_hex37663,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C07,NGA.002.002_hex37856,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C08,NGA.002.002_hex38432,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C09,NGA.002.002_hex38535,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C10,NGA.002.002_hex38628,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C11,NGA.002.002_hex38724,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C13,NGA.002.002_hex38820,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C14,NGA.002.002_hex38824,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C16,NGA.002.002_hex39305,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_C17,NGA.002.002_hex39498,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.004_C01,NGA.002.004_hex36720,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C02,NGA.002.004_hex36911,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C03,NGA.002.004_hex37008,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C05,NGA.002.004_hex37103,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C06,NGA.002.004_hex37105,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,inaccessible
+non_idp_NGA.002.004_C08,NGA.002.004_hex37294,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C09,NGA.002.004_hex37296,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C10,NGA.002.004_hex37391,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C11,NGA.002.004_hex37392,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C12,NGA.002.004_hex37392,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C13,NGA.002.004_hex37392,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C14,NGA.002.004_hex37393,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C15,NGA.002.004_hex37489,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C16,NGA.002.004_hex37682,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_C17,NGA.002.004_hex38356,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.005_C01,NGA.002.005_hex37670,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C02,NGA.002.005_hex37861,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C04,NGA.002.005_hex37958,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C05,NGA.002.005_hex37958,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C06,NGA.002.005_hex37958,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C07,NGA.002.005_hex38053,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C08,NGA.002.005_hex38053,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C09,NGA.002.005_hex38053,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C10,NGA.002.005_hex38054,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C11,NGA.002.005_hex38150,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C12,NGA.002.005_hex38150,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C13,NGA.002.005_hex38246,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C14,NGA.002.005_hex38246,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C15,NGA.002.005_hex38343,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_C16,NGA.002.005_hex38440,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,inaccessible
+non_idp_NGA.002.007_C01,NGA.002.007_hex38836,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.007_C02,NGA.002.007_hex39603,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,inaccessible
+non_idp_NGA.002.007_C03,NGA.002.007_hex39891,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.007_C04,NGA.002.007_hex40084,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,inaccessible
+non_idp_NGA.002.007_C08,NGA.002.007_hex40370,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.007_C09,NGA.002.007_hex40466,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,inaccessible
+non_idp_NGA.002.007_C10,NGA.002.007_hex40561,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.007_C11,NGA.002.007_hex40563,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.007_C12,NGA.002.007_hex40754,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.007_C13,NGA.002.007_hex40851,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.007_C14,NGA.002.007_hex40852,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.007_C15,NGA.002.007_hex40946,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.007_C16,NGA.002.007_hex41044,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,inaccessible
+non_idp_NGA.002.007_C17,NGA.002.007_hex41140,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.008_C01,NGA.002.008_hex35931,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C02,NGA.002.008_hex36028,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C03,NGA.002.008_hex36123,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C04,NGA.002.008_hex36125,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C05,NGA.002.008_hex36221,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C06,NGA.002.008_hex36317,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C07,NGA.002.008_hex36414,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C08,NGA.002.008_hex36510,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C09,NGA.002.008_hex36607,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C10,NGA.002.008_hex36608,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C13,NGA.002.008_hex36703,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C14,NGA.002.008_hex36799,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C15,NGA.002.008_hex36895,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C16,NGA.002.008_hex36992,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_C17,NGA.002.008_hex37375,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.013_C01,NGA.002.013_hex41333,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C02,NGA.002.013_hex41334,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C03,NGA.002.013_hex41430,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C04,NGA.002.013_hex41430,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C05,NGA.002.013_hex41431,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C06,NGA.002.013_hex41525,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C07,NGA.002.013_hex41526,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C08,NGA.002.013_hex41622,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C09,NGA.002.013_hex41622,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C10,NGA.002.013_hex41623,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C11,NGA.002.013_hex41718,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C12,NGA.002.013_hex41718,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C13,NGA.002.013_hex41718,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C14,NGA.002.013_hex41718,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C15,NGA.002.013_hex41718,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C16,NGA.002.013_hex41718,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.013_C17,NGA.002.013_hex41719,non_idp_NGA.002.013,non_idp,Adamawa,Michika,Partner B,2,accessible
+non_idp_NGA.002.014_C01,NGA.002.014_hex41044,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C02,NGA.002.014_hex41138,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C03,NGA.002.014_hex41138,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C04,NGA.002.014_hex41140,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C05,NGA.002.014_hex41235,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C06,NGA.002.014_hex41330,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C07,NGA.002.014_hex41330,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C08,NGA.002.014_hex41330,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C09,NGA.002.014_hex41330,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C10,NGA.002.014_hex41330,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C11,NGA.002.014_hex41330,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C12,NGA.002.014_hex41330,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C13,NGA.002.014_hex41332,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C14,NGA.002.014_hex41427,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C15,NGA.002.014_hex41428,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C16,NGA.002.014_hex41429,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.014_C17,NGA.002.014_hex41523,non_idp_NGA.002.014,non_idp,Adamawa,Mubi North,Partner B,2,accessible
+non_idp_NGA.002.018_C01,NGA.002.018_hex36620,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_C03,NGA.002.018_hex36908,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_C04,NGA.002.018_hex37003,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_C05,NGA.002.018_hex37098,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_C06,NGA.002.018_hex37101,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_C08,NGA.002.018_hex37293,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_C10,NGA.002.018_hex37580,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,inaccessible
+non_idp_NGA.002.018_C11,NGA.002.018_hex37676,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_C12,NGA.002.018_hex37866,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,inaccessible
+non_idp_NGA.002.018_C13,NGA.002.018_hex38155,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_C14,NGA.002.018_hex38346,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_C15,NGA.002.018_hex38634,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_C16,NGA.002.018_hex38923,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_C17,NGA.002.018_hex39403,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.020_C01,NGA.002.020_hex37669,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C02,NGA.002.020_hex37669,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C03,NGA.002.020_hex37765,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C04,NGA.002.020_hex37765,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C05,NGA.002.020_hex37765,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C06,NGA.002.020_hex37765,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C07,NGA.002.020_hex37765,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C08,NGA.002.020_hex37860,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C09,NGA.002.020_hex37861,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C10,NGA.002.020_hex37861,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C11,NGA.002.020_hex37861,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C12,NGA.002.020_hex37861,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_C13,NGA.002.020_hex37861,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.002_R1_01,NGA.002.002_hex37281,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.002_R1_02,NGA.002.002_hex38725,non_idp_NGA.002.002,non_idp,Adamawa,Fufore,Partner B,2,accessible
+non_idp_NGA.002.004_R1_01,NGA.002.004_hex37007,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.004_R1_02,NGA.002.004_hex37297,non_idp_NGA.002.004,non_idp,Adamawa,Gombi,Partner B,2,accessible
+non_idp_NGA.002.005_R1_01,NGA.002.005_hex37577,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.005_R1_02,NGA.002.005_hex38248,non_idp_NGA.002.005,non_idp,Adamawa,Girei,Partner B,2,accessible
+non_idp_NGA.002.007_R1_01,NGA.002.007_hex39124,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.007_R1_02,NGA.002.007_hex40180,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.007_R1_03,NGA.002.007_hex40560,non_idp_NGA.002.007,non_idp,Adamawa,Hong,Partner B,2,accessible
+non_idp_NGA.002.008_R1_01,NGA.002.008_hex36319,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.008_R1_02,NGA.002.008_hex37086,non_idp_NGA.002.008,non_idp,Adamawa,Jada,Partner B,2,accessible
+non_idp_NGA.002.018_R1_01,NGA.002.018_hex37195,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_R1_02,NGA.002.018_hex37772,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,accessible
+non_idp_NGA.002.018_R1_03,NGA.002.018_hex39115,non_idp_NGA.002.018,non_idp,Adamawa,Song,Partner B,2,inaccessible
+non_idp_NGA.002.020_R1_01,NGA.002.020_hex38052,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_R1_02,NGA.002.020_hex38052,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_R1_03,NGA.002.020_hex38052,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible
+non_idp_NGA.002.020_R1_04,NGA.002.020_hex38052,non_idp_NGA.002.020,non_idp,Adamawa,Yola North,Partner B,2,accessible

@@ -43,9 +43,11 @@ message(sprintf("Area: %d states, %d LGAs, %s km2", nrow(adm1), nrow(adm2),
                 format(round(as.numeric(st_area(area)) / 1e6), big.mark = ",")))
 
 # --- Hexagon grid cut at LGA boundaries, with households from WorldPop -----------
-# This step is slow and has no randomness, so it is cached in data/interim/.
+# This step is slow and has no randomness, so it is cached in data/interim/. The key includes the
+# input files' SHA-256, so new boundaries or population data rebuild the cache.
 cache <- here("data", "interim", "pieces_population.rds")
-cache_key <- list(cfg$area$states, cfg$area$hex_cellsize_m, crs, cfg$open_data$population$file)
+cache_key <- list(cfg$area$states, cfg$area$hex_cellsize_m, crs, cfg$open_data$population$file,
+                  cfg$open_data$boundaries$sha256, cfg$open_data$population$sha256)
 if (file.exists(cache) && identical(readRDS(cache)$key, cache_key)) {
   pieces <- readRDS(cache)$pieces
 } else {

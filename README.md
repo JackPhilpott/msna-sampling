@@ -23,11 +23,11 @@ from start to end, on open population data with a synthetic access layer and syn
 
 | Step | Result in the demo run |
 | :- | :- |
-| Sampling frame | 22,509 hexagon pieces with households from WorldPop, plus 490 synthetic IDP sites, across 11 states and 233 LGAs |
-| Access | A synthetic access layer leaves 186 LGAs where data collection is possible |
-| Stage 1 | 310 strata (LGA × IDP or non-IDP), 4,632 clusters, 27,792 households |
-| Resampling | Two rounds of partner reports: 1,005 clusters reported inaccessible, 720 replaced, 285 that could not be replaced |
-| Stage 2 | 6 primary and 6 reserve households for each of the 4,347 active clusters: 52,164 households |
+| Sampling frame | 22,492 hexagon pieces with households from WorldPop, plus 490 synthetic IDP sites, across 11 states and 233 LGAs |
+| Access | A synthetic access layer leaves 192 LGAs where data collection is possible |
+| Stage 1 | 319 strata (LGA × IDP or non-IDP), 4,751 clusters, 28,506 households |
+| Resampling | Two rounds of partner reports: 1,080 clusters reported inaccessible, 786 replaced, 294 that could not be replaced |
+| Stage 2 | 6 primary and 6 reserve households for each of the 4,457 active clusters: 53,484 households |
 | Partner outputs | One Excel workbook per partner, "Partner A" to "Partner T" |
 
 ## How it works
@@ -107,7 +107,7 @@ python -m venv .venv
 .venv/bin/python run_all.py                  # Windows: .venv\Scripts\python run_all.py
 ```
 
-The first run downloads about 14 MB of open data, then takes about 5 minutes. Later runs are
+The first run downloads about 11 MB of open data, then takes about 5 minutes. Later runs are
 quicker, because step 1 caches its slowest part in `data/interim/`. `python run_all.py 3` reruns
 from step 3 onwards. The seed is fixed, so every run gives byte-identical outputs. All settings are in `config.yml`, including the
 seed, the states, the hexagon size, the sample-size parameters, the access layer and the
@@ -153,14 +153,43 @@ No real survey data is used. That means no real sampling frames, partner details
 locations, or security data. The only real data is open data, which is downloaded by script and not
 committed:
 
-- **Boundaries:** Nigeria Subnational Administrative Boundaries (COD-AB), from the Office of the
-  Surveyor General of the Federation (OSGOF), Ehealth and the UN Cartographic Section, via
-  [HDX](https://data.humdata.org/dataset/cod-ab-nga). Licence:
-  [CC BY-IGO](https://creativecommons.org/licenses/by/3.0/igo/).
+- **Boundaries:** Source: OCHA / HDX,
+  [Nigeria – Subnational Administrative Boundaries (COD-AB)](https://data.humdata.org/dataset/cod-ab-nga),
+  published by HDX on 18 Dec 2026, from the Office of the Surveyor General of the Federation
+  (OSGOF), Ehealth and the UN Cartographic Section. Licence:
+  [CC BY-IGO](https://creativecommons.org/licenses/by/3.0/igo/). The boundaries and names shown and
+  the designations used do not imply official endorsement or acceptance by the United Nations.
+  HDX deletes the old file when it republishes the dataset, which it did twice in December 2026, so
+  a link to HDX doesn't last. Step 0 therefore downloads an exact copy of the 18 Dec file
+  (`nga_admin_boundaries.shp.zip`, 6,294,441 bytes), attached to this repo's release
+  [`cod-ab-nga-2026-12-18`](https://github.com/JackPhilpott/msna-sampling/releases/tag/cod-ab-nga-2026-12-18).
 - **Population:** WorldPop, Bondarenko M. et al. (2025), *Constrained estimates of 2015–2030 total
   number of people per grid square*, release R2025A v1, University of Southampton,
   [doi:10.5258/SOTON/WP00839](https://doi.org/10.5258/SOTON/WP00839). Licence:
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Step 0 downloads an exact copy
+  (`nga_pop_2026_CN_1km_R2025A_UA_v1.tif`, 4,376,727 bytes) from the same release, because
+  [WorldPop's own server](https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/NGA/v1/1km_ua/constrained/)
+  was unreachable for several days in December 2026.
+
+Both files are checked against the SHA-256 in `config.yml`, and the pipeline stops if either
+differs, instead of quietly building different outputs. Together they are a 10,671,168-byte
+download (6,294,441 + 4,376,727). The boundaries are extracted again whenever the zip changes.
+
+**New HDX versions (maintainers).** `python scripts/00_download_open_data.py --from-hdx` finds
+HDX's current boundaries file through the HDX API (dataset `cod-ab-nga`, file
+`nga_admin_boundaries.shp.zip`) and uses it only if its SHA-256 is the pinned one. Otherwise it
+stops, shows the new file's SHA-256, size and HDX date, and changes nothing. To re-pin to a new
+version:
+
+1. Set `sha256` under `open_data.boundaries` in `config.yml` to the new SHA-256.
+2. Run `python scripts/00_download_open_data.py --from-hdx`, then `python run_all.py 1`, and review
+   how the outputs change.
+3. Upload the zip as the asset of a new GitHub release, tagged `cod-ab-nga-<HDX date>`.
+4. Change the tag in `open_data.boundaries.url` in `config.yml`, and update this README.
+
+A GitHub Actions workflow (`hdx-check.yml`) makes the same comparison on the 1st of every month
+and reports the result in its run summary. It only reports: it never fails and never changes the
+pin.
 
 The 11 states are the real ones covered by the survey, because state and LGA names are public.
 Which LGAs are surveyed is decided by the synthetic access layer, not by the real list, so this repo
